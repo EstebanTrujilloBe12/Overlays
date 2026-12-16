@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="Sandías Enamoradas">
+  <defs><linearGradient id="rind" x2="0" y2="1"><stop stop-color="#d7ff7b"/><stop offset=".18" stop-color="#5ac84e"/><stop offset="1" stop-color="#128a4b"/></linearGradient><linearGradient id="melon" x2="0" y2="1"><stop stop-color="#ff8c8c"/><stop offset="1" stop-color="#e82d48"/></linearGradient></defs>
+  <ellipse cx="90" cy="151" rx="74" ry="12" fill="#482d59" opacity=".35"/>
+  <g stroke="#1b7143" stroke-width="5" stroke-linecap="round" fill="url(#rind)"><path d="M72 44c-17-28-43-22-45-10-1 9 15 6 24 19M104 42c7-28 35-35 42-23 4 8-12 12-24 26"/><path d="M88 38C79 15 92 5 104 9c8 3 4 17-8 30"/></g>
+  <g stroke="#fff2e5" stroke-width="5" stroke-linejoin="round"><path d="M30 80c0-26 21-47 47-47 24 0 43 19 43 43 0 19-11 39-28 57-7 8-16 15-26 15-13 0-24-12-33-25-13-18-23-31-23-43Z" fill="url(#melon)"/><path d="M150 80c0-26-21-47-47-47-24 0-43 19-43 43 0 19 11 39 28 57 7 8 16 15 26 15 13 0 24-12 33-25 13-18 23-31 23-43Z" fill="url(#melon)"/></g>
+  <g fill="#27213a"><path d="m52 78 4 7 4-7-4-6zm40 0 4 7 4-7-4-6zm-21 23 4 7 4-7-4-6zm35 0 4 7 4-7-4-6z"/></g>
+  <g fill="#ef3154"><path d="M47 61c-7-11-20 0-7 10l16 13 16-13c13-10 0-21-7-10-4-7-14-7-18 0Z"/><path d="M115 61c-7-11-20 0-7 10l16 13 16-13c13-10 0-21-7-10-4-7-14-7-18 0Z"/></g>
+  <g fill="none" stroke="#4b1731" stroke-width="4" stroke-linecap="round"><path d="M40 102c6 8 15 8 21 0M119 102c6 8 15 8 21 0"/></g>
+  <g stroke="#df6a76" stroke-width="4" stroke-linecap="round"><path d="m33 91-10-3m12 10-11 3m104-10 10-3m-12 10 11 3"/></g>
+  <g fill="url(#rind)" stroke="#176d44" stroke-width="4"><path d="M31 118c-15 3-20 18-8 20 11 2 18-10 20-19Z"/><path d="M149 118c15 3 20 18 8 20-11 2-18-10-20-19Z"/></g>
+</svg>

@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: overlay-rosquillas
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: OVERLAY_SECRET
+        generateValue: true
+      - key: RESTART_GIFTS
+        value: Doughnut,Dona,Rosquilla,Donut,Galaxy,Galaxia
+      - key: SAVE_GIFTS
+        value: Capybara,Sandias Enamoradas,Sandías Enamoradas,Watermelon Love
